@@ -2,4 +2,3 @@
 
 You can view the Issue on https://github.com/plesk/letsencrypt-plesk/issues/11#issuecomment-166916633
 
-This Feature is only available on **New Certificates**.
