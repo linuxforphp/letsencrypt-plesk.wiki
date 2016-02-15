@@ -1,3 +1,5 @@
+The following interface is available in the extension version 1.3 or higher (it has the issue with renewal options fixed).
+
 Issue a new certificate for `domain.tld` registered in Plesk with command line interface:
 ```
 plesk bin extension --exec letsencrypt cli.php -d domain.com -d www.domain.com
