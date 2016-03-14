@@ -16,4 +16,4 @@ For backward compatibility there is a bash wrapper:
 bash /usr/local/psa/admin/plib/modules/letsencrypt/scripts/le-run ...
 ```
 
-If you wand to use a domain that is not registered in Plesk, check out the script: https://gist.github.com/xgin/fbfa4577ad46955f472c
+If you want to use a domain that is not registered in Plesk, check out the script: https://gist.github.com/xgin/fbfa4577ad46955f472c
