@@ -18,8 +18,8 @@ smtpd_tls_key_file = /usr/local/psa/var/modules/letsencrypt/etc/live/ekazakov.ru
 
 Make sure to comment out the original lines.
 ```
-# smtpd_tls_cert_file = /etc/postfix/postfix_default.pem
-# smtpd_tls_key_file = $smtpd_tls_cert_file
+#smtpd_tls_cert_file = /etc/postfix/postfix_default.pem
+#smtpd_tls_key_file = $smtpd_tls_cert_file
 smtpd_tls_cert_file = /usr/local/psa/var/modules/letsencrypt/etc/live/ekazakov.ru/fullchain.pem
 smtpd_tls_key_file = /usr/local/psa/var/modules/letsencrypt/etc/live/ekazakov.ru/privkey.pem
 ```
