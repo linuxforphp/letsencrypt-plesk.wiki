@@ -15,8 +15,8 @@ Open the config file `/etc/postfix/main.cf` and append these lines:
 smtpd_tls_cert_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
 smtpd_tls_key_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
 
-smtp_tls_cert_file = /opt/psa/var/modules/letsencrypt/etc/live/plesk.digifi.ee/fullchain.pem
-smtp_tls_key_file = /opt/psa/var/modules/letsencrypt/etc/live/plesk.digifi.ee/privkey.pem
+smtp_tls_cert_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
+smtp_tls_key_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
 smtp_use_tls = yes
 ```
 
@@ -27,8 +27,8 @@ Make sure to comment out the original lines. Postfix dosen't have in default add
 smtpd_tls_cert_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
 smtpd_tls_key_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
 
-smtp_tls_cert_file = /opt/psa/var/modules/letsencrypt/etc/live/plesk.digifi.ee/fullchain.pem
-smtp_tls_key_file = /opt/psa/var/modules/letsencrypt/etc/live/plesk.digifi.ee/privkey.pem
+smtp_tls_cert_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
+smtp_tls_key_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
 smtp_use_tls = yes
 ```
 
