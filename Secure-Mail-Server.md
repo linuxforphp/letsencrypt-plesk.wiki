@@ -14,9 +14,11 @@ Open the config file `/etc/postfix/main.cf` and append these lines:
 ```
 smtpd_tls_cert_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
 smtpd_tls_key_file = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
+smtpd_tls_CAfile = /usr/local/psa/var/modules/letsencrypt/etc/live/example.org/chain.pem
 
 smtp_tls_cert_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/fullchain.pem
 smtp_tls_key_file = /opt/psa/var/modules/letsencrypt/etc/live/example.org/privkey.pem
+smtp_tls_CAfile = /opt/psa/var/modules/letsencrypt/etc/live/example.org/chain.pem
 smtp_use_tls = yes
 ```
 
